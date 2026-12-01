@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José Luis Sánchez Conrado | Portafolio Profesional</title>
+  <meta name="description" content="Portafolio profesional de José Luis Sánchez Conrado: Ingeniero en Sistemas y Soporte TI (CEDE Peto), Ingeniero Civil, Licenciado en Enseñanza del Idioma Inglés, Desarrollador EdTech y Fotógrafo Profesional en Peto, Yucatán." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            slate: {
+              850: '#151e2e',
+              900: '#0f172a',
+              950: '#090d16',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .glass-card {
+      background: rgba(30, 41, 59, 0.55);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+    }
+    .glass-card:hover {
+      border-color: rgba(56, 189, 248, 0.4);
+      transform: translateY(-3px);
+      transition: all 0.25s ease;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-200 font-sans antialiased selection:bg-sky-500 selection:text-white">
+
+  <!-- Navegación -->
+  <header class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#inicio" class="flex items-center gap-2.5 group">
+        <span class="w-9 h-9 rounded-lg bg-gradient-to-br from-sky-500 to-blue-600 flex items-center justify-center text-white font-bold text-sm tracking-wider shadow-lg shadow-sky-500/20">
+          JLSC
+        </span>
+        <span class="font-semibold text-slate-100 tracking-tight hidden sm:inline group-hover:text-sky-400 transition-colors">
+          José Luis Sánchez Conrado
+        </span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#sobre-mi" class="hover:text-sky-400 transition-colors">Sobre mí</a>
+        <a href="#especialidades" class="hover:text-sky-400 transition-colors">Especialidades</a>
+        <a href="#proyectos" class="hover:text-sky-400 transition-colors">Proyectos</a>
+        <a href="#formacion" class="hover:text-sky-400 transition-colors">Formación</a>
+        <a href="#contacto" class="px-4 py-2 rounded-lg bg-sky-500/10 text-sky-400 border border-sky-500/30 hover:bg-sky-500 hover:text-white transition-all">
+          Contacto
+        </a>
+      </nav>
+
+      <!-- Botón menú móvil -->
+      <button id="menu-btn" aria-label="Abrir menú" class="md:hidden p-2 rounded-lg text-slate-300 hover:bg-slate-800">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menú móvil desplegable -->
+    <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-4 space-y-2 text-sm">
+      <a href="#sobre-mi" class="block py-2 text-slate-300 hover:text-sky-400">Sobre mí</a>
+      <a href="#especialidades" class="block py-2 text-slate-300 hover:text-sky-400">Especialidades</a>
+      <a href="#proyectos" class="block py-2 text-slate-300 hover:text-sky-400">Proyectos</a>
+      <a href="#formacion" class="block py-2 text-slate-300 hover:text-sky-400">Formación</a>
+      <a href="#contacto" class="block py-2 text-sky-400 font-medium">Contacto</a>
+    </div>
+  </header>
+
+  <!-- Hero Section (Modificada para incluir foto) -->
+  <section id="inicio" class="relative overflow-hidden pt-16 pb-20 sm:pt-24 sm:pb-28">
+    <!-- Efecto de luz de fondo -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[750px] h-[360px] bg-sky-500/10 blur-[120px] rounded-full pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+      <div class="flex flex-col md:flex-row items-center gap-12 md:gap-16">
+        
+        <!-- Columna de la Foto (AQUÍ ESTÁ EL CAMBIO) -->
+        <div class="flex-shrink-0">
+          <div class="relative">
+            <!-- Círculo decorativo detrás -->
+            <div class="absolute -inset-1 bg-gradient-to-br from-sky-500 to-blue-600 rounded-full opacity-70 blur-lg"></div>
+            
+            <!-- Contenedor de la imagen (320px por 320px aprox) -->
+            <div class="relative w-56 h-56 md:w-72 md:h-72 rounded-full border-4 border-slate-950 shadow-2xl overflow-hidden bg-slate-800">
+              
+              <!-- IMAGEN DE PERFIL -->
+              <!-- Reemplaza 'mi-foto.jpg' con el nombre de tu archivo de imagen subido a GitHub -->
+              <img src="mi-foto.jpg" alt="José Luis Sánchez Conrado" class="w-full h-full object-cover">
+              
+            </div>
+            
+            <!-- Indicador de estado -->
+            <div class="absolute bottom-4 right-4 px-3 py-1 rounded-full bg-emerald-500 text-slate-950 text-xs font-bold flex items-center gap-1.5 shadow-lg">
+              <span class="relative flex h-3 w-3">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-slate-950 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-slate-950"></span>
+              </span>
+              EN YUCATÁN
+            </div>
+          </div>
+        </div>
+
+        <!-- Columna del Texto -->
+        <div class="flex-grow text-center md:text-left">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-tight">
+            José Luis Sánchez Conrado
+          </h1>
+
+          <p class="mt-4 text-lg sm:text-xl font-medium text-sky-400 leading-relaxed max-w-2xl">
+            Ingeniero en Sistemas (Soporte TI) • Ingeniero Civil • Licenciado en Enseñanza del Idioma Inglés • Fotógrafo Profesional
+          </p>
+
+          <p class="mt-5 text-base sm:text-lg text-slate-300 leading-relaxed max-w-2xl mx-auto md:mx-0">
+            Más de 15 años integrando soluciones en infraestructura tecnológica, ingeniería civil, desarrollo de aplicaciones educativas (EdTech), enseñanza del inglés y fotografía de bodas y retrato.
+          </p>
+
+          <div class="mt-8 flex flex-wrap items-center justify-center md:justify-start gap-4">
+            <a href="https://wa.me/529971270514" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm shadow-lg shadow-sky-500/25 transition-all">
+              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              WhatsApp: 997 127 0514
+            </a>
+
+            <a href="mailto:josesanchezconrado@gmail.com"
+               class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-slate-800/90 hover:bg-slate-800 text-slate-100 border border-slate-700 font-medium text-sm transition-all">
+              <svg class="w-4 h-4 text-sky-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              josesanchezconrado@gmail.com
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- El resto del código (Sobre mí, Especialidades, etc.) sigue igual abajo -->
+  <!-- (He omitido el resto aquí para no duplicar información, pero usa el archivo completo anterior y solo reemplaza el Hero Section) -->
+
+</body>
+</html>
